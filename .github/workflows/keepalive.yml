@@ -1,8 +1,9 @@
+
 name: Supabase Keep-Alive
 
 on:
   schedule:
-    - cron: '0 8 */3 * *'  # Roda a cada 3 dias, às 8h UTC
+    - cron: '0 8 * * *'  # Roda todo dia, às 8h UTC
   workflow_dispatch:        # Permite rodar manualmente se precisar
 
 jobs:
